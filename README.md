@@ -132,7 +132,7 @@ pkg update
 | `zed-remote-server` | The server of the editor Zed, to work on projects here from another computer | 1.34.0-2 | 1.34.0-2 |
 | `zed` | The editor Zed, for the desktop | – | 1.34.0-1 |
 
-**Known fault:** `curl` 8.24.0-3 and `git` 2.98.0-3 can damage large uploads over HTTPS. Downloads are not affected. Corrected
+**Known fault:** `curl` 8.24.0-3 and `git` 2.98.0-3 can damage uploads over HTTPS. Downloads are not affected. Corrected
 packages are in preparation. Until then, compare the hash of a file after you upload it.
 
 YNIX 0.9.4 gets the same signed packages from an older address. To use this repository instead, enter this as `root`, on a
