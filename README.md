@@ -104,12 +104,12 @@ pkg update
 | `ca-certificates` | Whom to believe about the names of HTTPS servers, the list of Mozilla | 1.0.12 | 1.0.12 |
 | `clang` | The compiler for C and C++, with the linker, the headers and the libraries | 23.1.8-5 | 23.1.8-5 |
 | `cmake` | Finds out how to build a project, and writes the files for make or Ninja | 4.5.2-5 | 4.5.2-5 |
-| `curl` | Get and send data with HTTPS, HTTP, FTP and other protocols | 8.24.0-3 | 8.24.0-3 |
+| `curl` | Get and send data with HTTPS, HTTP, FTP and other protocols | 8.24.0-4 | 8.24.0-4 |
 | `diffutils` | GNU diff, cmp, diff3 and sdiff, which compare files | 3.10-4 | 3.10-4 |
 | `equilibrix` | Equilibrix, the storage of a cluster: volumes with copies on several machines | 0.2.6 | 0.2.6 |
 | `findutils` | find and xargs of uutils | 0.11.0-4 | 0.11.0-4 |
 | `gawk` | GNU awk, a language for work with text, with more than awk has | 5.4.2-1 | 5.4.2-1 |
-| `git` | Git, the history of files and work on them together | 2.98.0-3 | 2.98.0-3 |
+| `git` | Git, the history of files and work on them together | 2.98.0-4 | 2.98.0-4 |
 | `go` | The compiler and the tools for the programming language Go | 1.27.5-1 | 1.27.5-1 |
 | `google-guest-agent` | Users, OS Login, SSH keys, scripts and clock from the metadata of Google Cloud | 0.2.1 | 0.2.1 |
 | `grep` | GNU grep, which searches for text | 3.11-4 | 3.11-4 |
@@ -132,8 +132,7 @@ pkg update
 | `zed-remote-server` | The server of the editor Zed, to work on projects here from another computer | 1.34.0-2 | 1.34.0-2 |
 | `zed` | The editor Zed, for the desktop | – | 1.34.0-1 |
 
-**Known fault:** `curl` 8.24.0-3 and `git` 2.98.0-3 can damage uploads over HTTPS. Downloads are not affected. Corrected
-packages are in preparation. Until then, compare the hash of a file after you upload it.
+`curl` before 8.24.0-4 and `git` before 2.98.0-4 can damage uploads over HTTPS, so update them with `pkg update`.
 
 YNIX 0.9.4 gets the same signed packages from an older address. To use this repository instead, enter this as `root`, on a
 machine with Arm with `aarch64` in place of `x86_64`:
