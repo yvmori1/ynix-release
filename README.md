@@ -101,8 +101,9 @@ pkg update
 | `awk` | The original awk of Aho, Weinberger and Kernighan | 20231127-4 | 20231127-4 |
 | `bash` | GNU Bash, the shell that users get after a login | 5.3.20-4 | 5.3.20-4 |
 | `browser` | The web browser for the desktop, with WebKit | – | 2.54.6-2 |
+| `bzip2` | Make files smaller, and unpack files that end with .bz2 | 1.0.8-1 | 1.0.8-1 |
 | `ca-certificates` | Whom to believe about the names of HTTPS servers, the list of Mozilla | 1.0.12 | 1.0.12 |
-| `clang` | The compiler for C and C++, with the linker, the headers and the libraries | 23.1.8-5 | 23.1.8-5 |
+| `clang` | The compiler for C and C++, with the linker, the headers and the libraries | 23.1.8-6 | 23.1.8-6 |
 | `cmake` | Finds out how to build a project, and writes the files for make or Ninja | 4.5.2-5 | 4.5.2-5 |
 | `curl` | Get and send data with HTTPS, HTTP, FTP and other protocols | 8.24.0-4 | 8.24.0-4 |
 | `diffutils` | GNU diff, cmp, diff3 and sdiff, which compare files | 3.10-4 | 3.10-4 |
@@ -125,10 +126,11 @@ pkg update
 | `ripgrep` | Search for text in all files of a directory | 16.0.0-4 | 16.0.0-4 |
 | `rust-system` | Compile YNIX with the package rust, for Arm, Intel and AMD | 1.97.0-6 | 1.97.0-6 |
 | `rust-tools` | Clippy, rustfmt and rust-analyzer, to check and write programs in Rust | 1.97.0-6 | 1.97.0-6 |
-| `rust` | The Rust compiler and Cargo | 1.97.0-6 | 1.97.0-6 |
+| `rust` | The Rust compiler and Cargo | 1.97.0-7 | 1.97.0-7 |
 | `sed` | GNU sed, which changes text | 4.9-4 | 4.9-4 |
 | `tar` | GNU tar, which puts many files into one archive | 1.35-4 | 1.35-4 |
 | `vim` | Vim, an editor for text and programs, also as vi | 9.2.1600-4 | 9.2.1600-4 |
+| `xz` | Make files much smaller, and unpack files that end with .xz or .lzma | 5.8.5-1 | 5.8.5-1 |
 | `zed-remote-server` | The server of the editor Zed, to work on projects here from another computer | 1.34.0-2 | 1.34.0-2 |
 | `zed` | The editor Zed, for the desktop | – | 1.34.0-1 |
 
