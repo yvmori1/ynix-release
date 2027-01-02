@@ -115,7 +115,7 @@ pkg update
 | `google-guest-agent` | Users, OS Login, SSH keys, scripts and clock from the metadata of Google Cloud | 0.2.1 | 0.2.1 |
 | `grep` | GNU grep, which searches for text | 3.11-4 | 3.11-4 |
 | `gzip` | GNU gzip, which makes files smaller | 1.15-4 | 1.15-4 |
-| `jaq` | Search and change JSON, YAML, TOML, XML, CBOR and CSV, with the language of jq | 3.2.0-1 | 3.2.0-1 |
+| `jaq` | Search and change JSON, YAML, TOML, XML, CBOR and CSV, with the language of jq | 3.3.0-1 | 3.3.0-1 |
 | `less` | less, which shows text page by page | 710-5 | 710-5 |
 | `llama` | Runs language models on the processor or the graphics card | – | b13849-1 |
 | `make` | GNU make, which builds what has changed in a project | 4.4.1-5 | 4.4.1-5 |
@@ -136,7 +136,9 @@ pkg update
 
 `curl` before 8.24.0-4 and `git` before 2.98.0-4 can damage uploads over HTTPS, so update them with `pkg update`.
 
-YNIX 0.9.4 gets the same signed packages from an older address. To use this repository instead, enter this as `root`, on a
+Until the end of January 24, 2027, the lists of packages are signed with a [second key](#is-a-file-genuine), which YNIX knows since version
+0.10.0. Version 0.9.4 gets its packages from an older address, without what was added here since. With this repository, it
+refuses the lists until January 25, or later if they are not signed again by then. To use this repository from then on, enter this as `root`, on a
 machine with Arm with `aarch64` in place of `x86_64`:
 
 ```sh
@@ -154,6 +156,12 @@ this by itself, and installs nothing that does not match. The public key is:
 
 ```
 5147bcda68fbe43b59512a52adefb915325fe37a7aeca73e3a032a9923f6d6a6
+```
+
+Until the end of January 24, 2027 (Toronto time), there is a second key, only for packages. YNIX refuses what it has signed after that:
+
+```
+2a6f1e7499c0071255186d35a190ec4ed1dc69966d5f386bbb614243586a2837
 ```
 
 For an image that you download by hand, compare the SHA-256 with `shasum -a 256 FILE` on a Mac, or `sha256sum FILE` on Linux:
